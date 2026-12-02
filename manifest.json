@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "gitStruct – GitHub Folder Structure",
   "short_name": "gitStruct",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "See, search and copy any GitHub repo's folder structure as a tree, Markdown, path list or JSON — in one click.",
   "action": {
     "default_popup": "index.html",
